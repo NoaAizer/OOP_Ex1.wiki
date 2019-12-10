@@ -21,5 +21,6 @@ isZero-  Tests if this is the zero Polynom.<br />
 Root-  Finding a numerical value between two values when f(x)=0 (or farther than that at most in eps).<br />
 Derivative- This function returns the Polynom’s derivative.<br />
 Area- Compute a Riman's integral from x0 to x1 in eps steps.<br />
+&nbsp;&nbsp;&nbsp;&nbsp; For more information: https://en.wikipedia.org/wiki/Riemann_integral<br />
 Iterator- Passing on the Polynom (on each Monom of the Polynom)<br />
 toString- returns a string of the Polynom.<br />
