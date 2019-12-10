@@ -1,0 +1,1 @@
+*In this project we an enum for the valid operations on ComplexFunction class, and we have 4 JUNIT tests for: Polynom, Monom, ComplexFunction, Functions_GUI. We also have 7 classes*
