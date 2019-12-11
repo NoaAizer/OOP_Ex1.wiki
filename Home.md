@@ -1,1 +1,1 @@
-Welcome to the Polynom_Ex1 wiki!
+Welcome to the OOP_Ex1 wiki!
