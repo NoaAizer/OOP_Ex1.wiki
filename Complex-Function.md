@@ -29,6 +29,6 @@ Each complex function have these three fields: leftFunc, rightFunc, op.<br />
 each other etc.)-<br />
 The best way to test if two complex functions are equals is to check if their values with a few different numbers are equals.
 So we built a visual equals function to determine if it's true or false, checking all the values between -1 to 1, each time increasing the number by 0.0000001 (Epsilon) <br />
- * **Note:** In most cases this system is working, except when the two functions are equal between x = -1 and x = 1 but in the other x values they have different values.<br />
+ * **Note:** In most cases this system is working, except when the two functions are equal between x= -1 and x= 1 but in the other x values they have different values.<br />
 
 
