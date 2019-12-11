@@ -23,7 +23,8 @@ Each complex function have these three fields: leftFunc, rightFunc, op.<br />
  **initFromString-** creates a complex function from a given String<br />
  **copy-** deep copies this complex function<br />
 **toString-** prints to user this complex function.
- **equals-** checkes if two complex functions are eqauls. while we were working on this project,
+
+**equals-** checkes if two complex functions are eqauls. while we were working on this project,
    we found out that it is impossible for us to determine if two function are equals by a String (factors can divided by 
 each other etc.)-<br />
 The best way to test if two complex functions are equals is to check if their values with a few different numbers are equals.
