@@ -15,7 +15,7 @@ Each complex function have these three fields: leftFunc, rightFunc, op.<br />
  **div-** divides the leftFunc by the rightFunc<br />
  **max-** returns the max value between the leftFunc and the rightFunc<br />
  **min-** returns the min value between the leftFunc and the rightFunc<br />
- **comp-** returns the function composition of this rightFunc on this leftFunc<br />
+ **comp-** returns the function composition of this leftFunc on this rightFunc<br />
  **left-** returns the leftFunc<br />
  **right-** returns the rightFunc<br />
  **getOp-** returns the operation of this complex function<br />
